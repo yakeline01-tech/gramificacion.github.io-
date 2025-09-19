@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego de Matemáticas Divertidas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌟 Juego de Matemáticas 🌟</h1>
+    <p>Supera los retos y gana tu insignia</p>
+  </header>
+
+  <main>
+    <!-- Intro -->
+    <section id="intro" class="active">
+      <button onclick="startGame()">Comenzar</button>
+    </section>
+
+    <!-- Juego 1: Emparejar cartas -->
+    <section id="game1">
+      <h2>🔢 Juego 1: Empareja los números</h2>
+      <p>Haz clic en dos cartas que correspondan</p>
+      <div id="card-board"></div>
+      <p id="feedback1"></p>
+    </section>
+
+    <!-- Juego 2: Crucigrama -->
+    <section id="game2">
+      <h2>➕➖ Juego 2: Solución de operaciones</h2>
+      <table id="crucigrama">
+        <tr>
+          <td>2+2=</td><td><input maxlength="1" id="c1"></td>
+        </tr>
+        <tr>
+          <td>5-3=</td><td><input maxlength="1" id="c2"></td>
+        </tr>
+        <tr>
+          <td>1+3=</td><td><input maxlength="1" id="c3"></td>
+        </tr>
+      </table>
+      <button onclick="checkCrucigrama()">Comprobar</button>
+      <p id="feedback2"></p>
+    </section>
+
+    <!-- Juego 3: Laberinto -->
+    <section id="game3">
+      <h2>🏁 Juego 3: Sal del laberinto</h2>
+      <p>Usa las flechas del teclado ⬆️⬇️⬅️➡️</p>
+      <canvas id="maze" width="300" height="300"></canvas>
+      <p id="feedback3"></p>
+    </section>
+
+    <!-- Final -->
+    <section id="final">
+      <h2>🎉 ¡Felicidades! 🎉</h2>
+      <p>Completaste todos los juegos y ganaste tu insignia.</p>
+      <img src="img/insignia.png" alt="Insignia" width="150">
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
